@@ -1,0 +1,40 @@
+# Vivado and XSim work directories and generated implementations
+.Xil/
+xsim.dir/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+/build-basys3/
+/logs/
+
+# Waveforms, tool logs and intermediate files
+*.wdb
+*.vcd
+*.fst
+*.jou
+*.log
+*.pb
+*.str
+*.dcp
+*.bit
+*.ltx
+
+# Verilator builds and Python bytecode
+obj_dir/
+__pycache__/
+*.py[cod]
+
+# Local release bundles and extracted copies
+/Basys3-calendar-100MHz/
+/Basys3-calendar-*.zip
+/cpuDesign-multicycle.zip
+
+# Course handouts and local reference manuals
+/2-任务书.doc
+/附录1-WeihaiMIPS指令手册.pdf
+/附录2-MIPS源码示例.pdf
+/课程设计报告撰写说明.pdf
+/Basys3ReferenceManual.pdf
